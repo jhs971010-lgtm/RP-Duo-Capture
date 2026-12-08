@@ -1,0 +1,11 @@
+PolyForm Noncommercial License 1.0.0
+
+This software and its original app icon are made available under the complete,
+unmodified PolyForm Noncommercial License 1.0.0, incorporated by reference:
+
+https://polyformproject.org/licenses/noncommercial/1.0.0.txt
+
+Required Notice: Copyright (c) 2026 Duo Capture contributors.
+
+Keep the license URL (or a full copy of the official license terms) and the
+Required Notice with any distributed copy. The official terms govern.
